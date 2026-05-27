@@ -1,0 +1,720 @@
+---
+
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>devops_stuff</title>
+	</head>
+	<body>
+		<div class="top-pills">
+			<div class="human-badge">✍️ 100% insan ka socha-samjha content · no AI generated</div>
+			<a href="/learn" class="quick-start">👉 Click here to start learning →</a>
+		</div>
+
+		<h1>devops_stuff</h1>
+		<p class="lead">Every fresher asks these. We'll answer them.</p>
+
+		<div class="q-grid">
+			<div class="q-box">
+				<div class="q-emoji">🤔</div>
+				<div class="q-text">Why devops?</div>
+			</div>
+			<div class="q-box">
+				<div class="q-emoji">💡</div>
+				<div class="q-text">What is devops?</div>
+			</div>
+			<div class="q-box">
+				<div class="q-emoji">💼</div>
+				<div class="q-text">Kya devops mujhe job dega?</div>
+			</div>
+			<div class="q-box">
+				<div class="q-emoji">🚀</div>
+				<div class="q-text">What's my future in devops?</div>
+			</div>
+			<div class="q-box q-highlight">
+				<div class="q-emoji">💰</div>
+				<div class="q-text">Job dega to paisa kitna dega?</div>
+			</div>
+		</div>
+
+		<div class="note">
+			<span class="note-tag">💬 NOTE FROM A BHAI</span>
+			<p class="note-text">
+				🙋‍♂️ Bhaiyon, ek baat bol du — yeh website maine isliye banai hai kyunki jo doubts mere the, wahi doubts aaj aap logon ke bhi honge.
+			</p>
+			<p class="note-text">
+				Bas thoda patience rakho aur is website ko padho — I <strong>promise</strong>, saare doubts clear ho jayenge. 💯
+			</p>
+			<p class="note-text">
+				Aap akele nahi ho. Hum sab issi raaste se gaye hain. 🫶
+			</p>
+		</div>
+
+		<div class="note note-mint">
+			<span class="note-tag">💪 REAL TALK</span>
+			<p class="note-text">
+				😅 Mujhe pata hai — agar tu 3rd-tier college se hai, to 4th year tak bhi shayad bas <strong>arrays</strong> se aage nahi badha hoga. Main bhi wahin tha.
+			</p>
+			<p class="note-text">
+				Trust me — tech mein itne scopes hain ki count bhi nahi kar sakta. Aur yahaan hum DevOps ki baat karenge. 🚀
+			</p>
+		</div>
+
+		<div class="note note-peach">
+			<span class="note-tag">💡 AJJ KA GYAN</span>
+			<p class="note-text">
+				Sachai bata du — mujhe coding <strong>boring</strong> lagti thi. Array, Java, wahi same cheezein kar kar ke bore ho jata tha. Issi liye maine yeh naya scope explore kiya — <strong>DevOps</strong>.
+			</p>
+			<p class="note-text">
+				Easy mat samajh lena — yeh bhi tough hai. Par bahut <strong>interesting</strong> hai. Bore nahi hoga.
+			</p>
+			<p class="note-text">
+				Aur sun — yeh field tujhe pure college life se leke aage tak <strong>life ki bheed se aage</strong> rakhega. Hamesha. 🚀
+			</p>
+			<div class="note-signoff">— Rathi ji</div>
+		</div>
+
+		<h2 class="begin">Chaliye shuru karte hain — let's begin the match 🥊</h2>
+
+		<div class="journey-cta">
+			<div class="journey-cta-tag">🚀 START YOUR DEVOPS JOURNEY</div>
+			<h3 class="journey-cta-title">Ready to begin?</h3>
+			<p class="journey-cta-sub">Step-by-step path from zero to job. No fluff. No gatekeeping. Just real talk.</p>
+
+			<div class="journey-cta-steps">
+				<span class="journey-step">🤔 Doubts</span>
+				<span class="journey-arrow">→</span>
+				<span class="journey-step">📚 Concepts</span>
+				<span class="journey-arrow">→</span>
+				<span class="journey-step">🛠️ Projects</span>
+				<span class="journey-arrow">→</span>
+				<span class="journey-step">💼 Job</span>
+			</div>
+
+			<a href="/start" class="journey-cta-btn">
+				<span>👉 Click here to start the journey</span>
+				<span class="journey-cta-arrow">→</span>
+			</a>
+		</div>
+
+		<a href="/notes" class="study-box">
+			<div class="study-box-emoji">📚</div>
+			<div class="study-box-text">
+				<div class="study-box-tag">📖 NOTES & CHEAT SHEETS</div>
+				<h3 class="study-box-title">All notes, cheat sheets & PDFs in one place</h3>
+				<p class="study-box-sub">Quick references — design coming soon, content building up.</p>
+			</div>
+			<div class="study-box-arrow">→</div>
+		</a>
+
+		<!-- Floating certifications bubble -->
+		<button id="cert-bubble" class="cert-bubble" type="button" aria-label="View DevOps certifications">
+			<span class="cert-bubble-emoji">🎓</span>
+			<span class="cert-bubble-label">Certs</span>
+			<span class="cert-bubble-pulse" aria-hidden="true"></span>
+		</button>
+
+		<!-- Certifications modal -->
+		<div id="cert-modal" class="cert-modal" hidden>
+			<div class="cert-modal-backdrop" data-close></div>
+			<div class="cert-modal-content" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title">
+				<button class="cert-modal-close" type="button" data-close aria-label="Close">✕</button>
+
+				<span class="cert-modal-tag">🎓 CERTIFICATIONS</span>
+				<h2 class="cert-modal-title" id="cert-modal-title">DevOps certs that <em>actually</em> matter</h2>
+				<p class="cert-modal-sub">Pick smart. Don't collect blindly.</p>
+
+				<div class="cert-section">
+					<h3>🌟 Must-have <span class="cert-section-hint">pick 1–2</span></h3>
+					<div class="cert-row"><span class="cert-name">AWS SAA</span><span class="cert-desc">Solutions Architect Associate · most popular cloud cert</span></div>
+					<div class="cert-row"><span class="cert-name">AZ-104</span><span class="cert-desc">Azure Administrator Associate</span></div>
+					<div class="cert-row"><span class="cert-name">CKA</span><span class="cert-desc">Certified Kubernetes Administrator</span></div>
+					<div class="cert-row"><span class="cert-name">Terraform Associate</span><span class="cert-desc">HashiCorp · IaC fundamentals</span></div>
+				</div>
+
+				<div class="cert-section">
+					<h3>🔥 Advanced <span class="cert-section-hint">after 1–2 yrs exp</span></h3>
+					<div class="cert-row"><span class="cert-name">AWS DevOps Pro</span><span class="cert-desc">bada cert, bada respect</span></div>
+					<div class="cert-row"><span class="cert-name">CKS</span><span class="cert-desc">Certified Kubernetes Security Specialist</span></div>
+					<div class="cert-row"><span class="cert-name">AZ-400</span><span class="cert-desc">Azure DevOps Engineer Expert</span></div>
+				</div>
+
+				<div class="cert-section">
+					<h3>🐧 Linux foundation <span class="cert-section-hint">optional</span></h3>
+					<div class="cert-row"><span class="cert-name">LFCS</span><span class="cert-desc">Linux Foundation Certified Sysadmin</span></div>
+					<div class="cert-row"><span class="cert-name">RHCSA</span><span class="cert-desc">Red Hat Certified Sysadmin</span></div>
+				</div>
+
+				<div class="cert-tip">
+					💡 <strong>Bhai tip:</strong> Certs ke peeche andha-dhund mat bhag. Pehle <strong>skills</strong> banao, fir cert lo — recruiter ko prove karne ke liye.
+				</div>
+			</div>
+		</div>
+
+		<script is:inline>
+			(function () {
+				var bubble = document.getElementById('cert-bubble');
+				var modal = document.getElementById('cert-modal');
+				if (!bubble || !modal) return;
+
+				function open() {
+					modal.removeAttribute('hidden');
+					document.body.style.overflow = 'hidden';
+				}
+				function close() {
+					modal.setAttribute('hidden', '');
+					document.body.style.overflow = '';
+				}
+
+				bubble.addEventListener('click', open);
+				modal.querySelectorAll('[data-close]').forEach(function (el) {
+					el.addEventListener('click', close);
+				});
+				document.addEventListener('keydown', function (e) {
+					if (e.key === 'Escape' && !modal.hasAttribute('hidden')) close();
+				});
+			})();
+		</script>
+	</body>
+</html>
+
+<style>
+	body {
+		font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+		background: #ffffff;
+		color: #000000;
+		max-width: 1100px;
+		margin: 0 auto;
+		padding: 2rem 1.5rem;
+		line-height: 1.5;
+	}
+
+	.top-pills {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		align-items: center;
+		margin-bottom: 1rem;
+	}
+
+	.human-badge {
+		display: inline-block;
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		padding: 0.3rem 0.65rem;
+		border: 2px solid #000;
+		background: #fff;
+	}
+
+	.quick-start {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.35rem;
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		padding: 0.3rem 0.7rem;
+		border: 2px solid #000;
+		background: #fde047;
+		color: #000;
+		text-decoration: none;
+		transition: transform 0.15s ease, box-shadow 0.15s ease;
+	}
+
+	.quick-start:hover {
+		transform: translate(-2px, -2px);
+		box-shadow: 3px 3px 0 #000;
+	}
+
+	h1 {
+		font-size: 2.25rem;
+		margin: 0 0 0.5rem;
+		font-weight: 700;
+		letter-spacing: -0.02em;
+	}
+
+	.lead {
+		margin: 0 0 2rem;
+		color: #444;
+		font-size: 1.05rem;
+	}
+
+	.q-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+		gap: 0.65rem;
+	}
+
+	.q-box {
+		border: 2px solid #000;
+		padding: 0.75rem 0.85rem;
+		background: #fff;
+		box-shadow: 3px 3px 0 #000;
+		transition: transform 0.15s ease, box-shadow 0.15s ease;
+	}
+
+	.q-box:hover {
+		transform: translate(-2px, -2px);
+		box-shadow: 5px 5px 0 #000;
+	}
+
+	.q-emoji {
+		font-size: 1.25rem;
+		margin-bottom: 0.3rem;
+	}
+
+	.q-text {
+		font-size: 0.88rem;
+		font-weight: 600;
+		line-height: 1.35;
+	}
+
+	.q-highlight {
+		background: #fde047;
+	}
+
+	.note {
+		margin-top: 1.5rem;
+		border: 2px solid #000;
+		background: #fce7f3;
+		padding: 1.25rem 1.25rem 1rem;
+		box-shadow: 4px 4px 0 #000;
+	}
+
+	.note-tag {
+		display: inline-block;
+		background: #000;
+		color: #fff;
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		padding: 0.22rem 0.6rem;
+		margin-bottom: 0.85rem;
+	}
+
+	.note-text {
+		margin: 0 0 0.7rem;
+		font-size: 1rem;
+		line-height: 1.6;
+		color: #000;
+	}
+
+	.note-text:last-child {
+		margin-bottom: 0;
+	}
+
+	.note-text strong {
+		background: #fff;
+		padding: 0 0.2rem;
+		font-weight: 700;
+	}
+
+	.note-mint {
+		background: #d1fae5;
+	}
+
+	.note-peach {
+		background: #fed7aa;
+	}
+
+	.note-signoff {
+		margin-top: 0.9rem;
+		text-align: right;
+		font-style: italic;
+		font-weight: 600;
+		font-size: 0.95rem;
+		color: #000;
+	}
+
+	.begin {
+		text-align: center;
+		font-size: clamp(1.4rem, 3vw, 2rem);
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		margin: 3rem 0 1rem;
+		padding-top: 2rem;
+		border-top: 2px solid #000;
+	}
+
+	.journey-cta {
+		margin: 1.5rem 0 2.5rem;
+		background: #000;
+		color: #fff;
+		border: 2px solid #000;
+		padding: 2rem 1.75rem;
+		box-shadow: 6px 6px 0 #fde047;
+		text-align: center;
+	}
+
+	.journey-cta-tag {
+		display: inline-block;
+		background: #fde047;
+		color: #000;
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.12em;
+		padding: 0.3rem 0.7rem;
+		margin-bottom: 1rem;
+		font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	}
+
+	.journey-cta-title {
+		font-size: clamp(1.6rem, 3.5vw, 2.25rem);
+		font-weight: 800;
+		letter-spacing: -0.025em;
+		margin: 0 0 0.5rem;
+		color: #fff;
+	}
+
+	.journey-cta-sub {
+		color: #cccccc;
+		font-size: 0.98rem;
+		margin: 0 0 1.5rem;
+		line-height: 1.5;
+	}
+
+	.journey-cta-steps {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.5rem;
+		flex-wrap: wrap;
+		margin: 0 0 1.75rem;
+		font-size: 0.85rem;
+	}
+
+	.journey-step {
+		background: rgba(255, 255, 255, 0.08);
+		padding: 0.45rem 0.85rem;
+		border-radius: 999px;
+		color: #fff;
+		white-space: nowrap;
+		font-weight: 500;
+		border: 1px solid rgba(255, 255, 255, 0.12);
+	}
+
+	.journey-arrow {
+		color: #fde047;
+		font-weight: 700;
+		font-size: 1rem;
+	}
+
+	.journey-cta-btn {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5rem;
+		background: #fde047;
+		color: #000;
+		text-decoration: none;
+		padding: 0.95rem 1.6rem;
+		border: 2px solid #fde047;
+		font-weight: 700;
+		font-size: 1rem;
+		letter-spacing: -0.005em;
+		box-shadow: 4px 4px 0 #fff;
+		transition: transform 0.15s ease, box-shadow 0.15s ease;
+	}
+
+	.journey-cta-btn:hover {
+		transform: translate(-2px, -2px);
+		box-shadow: 6px 6px 0 #fff;
+	}
+
+	.journey-cta-arrow {
+		transition: transform 0.15s ease;
+	}
+
+	.journey-cta-btn:hover .journey-cta-arrow {
+		transform: translateX(3px);
+	}
+
+	.study-box {
+		display: flex;
+		align-items: center;
+		gap: 1.25rem;
+		margin: 0 0 2.5rem;
+		padding: 1.4rem 1.5rem;
+		background: #bae6fd;
+		border: 2px solid #000;
+		box-shadow: 4px 4px 0 #000;
+		text-decoration: none;
+		color: #000;
+		transition: transform 0.15s ease, box-shadow 0.15s ease;
+	}
+
+	.study-box:hover {
+		transform: translate(-2px, -2px);
+		box-shadow: 6px 6px 0 #000;
+	}
+
+	.study-box-emoji {
+		font-size: 2.25rem;
+		line-height: 1;
+		flex-shrink: 0;
+	}
+
+	.study-box-text {
+		flex: 1;
+		min-width: 0;
+	}
+
+	.study-box-tag {
+		font-size: 0.7rem;
+		font-weight: 700;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+		margin-bottom: 0.25rem;
+		font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+		opacity: 0.75;
+	}
+
+	.study-box-title {
+		font-size: 1.1rem;
+		font-weight: 700;
+		letter-spacing: -0.015em;
+		margin: 0 0 0.25rem;
+	}
+
+	.study-box-sub {
+		margin: 0;
+		font-size: 0.9rem;
+		color: #1f3a5f;
+	}
+
+	.study-box-arrow {
+		font-size: 1.6rem;
+		font-weight: 700;
+		flex-shrink: 0;
+		transition: transform 0.15s ease;
+	}
+
+	.study-box:hover .study-box-arrow {
+		transform: translateX(4px);
+	}
+
+	@media (max-width: 480px) {
+		.study-box {
+			flex-direction: column;
+			text-align: center;
+			padding: 1.25rem;
+		}
+		.study-box-arrow {
+			display: none;
+		}
+	}
+
+	/* Floating certifications bubble */
+	.cert-bubble {
+		position: fixed;
+		bottom: 1.5rem;
+		right: 1.5rem;
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		background: #000;
+		color: #fff;
+		border: 2px solid #000;
+		border-radius: 999px;
+		padding: 0.75rem 1.1rem;
+		cursor: pointer;
+		font-weight: 700;
+		font-size: 0.95rem;
+		box-shadow: 4px 4px 0 #fde047;
+		z-index: 100;
+		font-family: inherit;
+		animation: bubble-float 3.2s ease-in-out infinite;
+	}
+
+	.cert-bubble:hover {
+		transform: translateY(-3px);
+		box-shadow: 6px 6px 0 #fde047;
+	}
+
+	.cert-bubble-emoji {
+		font-size: 1.2rem;
+		line-height: 1;
+	}
+
+	.cert-bubble-pulse {
+		position: absolute;
+		inset: -4px;
+		border-radius: 999px;
+		border: 2px solid #000;
+		opacity: 0.6;
+		animation: bubble-pulse 2s ease-out infinite;
+		pointer-events: none;
+	}
+
+	@keyframes bubble-float {
+		0%, 100% { transform: translateY(0); }
+		50%      { transform: translateY(-6px); }
+	}
+
+	@keyframes bubble-pulse {
+		0%   { transform: scale(1);   opacity: 0.6; }
+		100% { transform: scale(1.25); opacity: 0; }
+	}
+
+	/* Certifications modal */
+	.cert-modal {
+		position: fixed;
+		inset: 0;
+		z-index: 200;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		padding: 1rem;
+	}
+
+	.cert-modal[hidden] {
+		display: none;
+	}
+
+	.cert-modal-backdrop {
+		position: absolute;
+		inset: 0;
+		background: rgba(0, 0, 0, 0.55);
+		animation: cm-fade 0.2s ease;
+	}
+
+	.cert-modal-content {
+		position: relative;
+		background: #fff;
+		border: 2px solid #000;
+		box-shadow: 8px 8px 0 #000;
+		padding: 2rem 1.75rem 1.75rem;
+		max-width: 620px;
+		width: 100%;
+		max-height: 85vh;
+		overflow-y: auto;
+		animation: cm-slide 0.25s ease;
+	}
+
+	@keyframes cm-fade  { from { opacity: 0; } to { opacity: 1; } }
+	@keyframes cm-slide { from { transform: translateY(16px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+	.cert-modal-close {
+		position: absolute;
+		top: 0.6rem;
+		right: 0.6rem;
+		width: 34px;
+		height: 34px;
+		background: #fff;
+		border: 2px solid #000;
+		cursor: pointer;
+		font-weight: 700;
+		font-size: 0.95rem;
+		transition: background 0.15s ease, color 0.15s ease;
+	}
+
+	.cert-modal-close:hover {
+		background: #000;
+		color: #fff;
+	}
+
+	.cert-modal-tag {
+		display: inline-block;
+		background: #000;
+		color: #fde047;
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.1em;
+		padding: 0.22rem 0.6rem;
+		margin-bottom: 0.85rem;
+		font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	}
+
+	.cert-modal-title {
+		font-size: clamp(1.3rem, 3vw, 1.65rem);
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		margin: 0 0 0.4rem;
+		line-height: 1.25;
+	}
+
+	.cert-modal-title em {
+		background: #fde047;
+		font-style: italic;
+		padding: 0 0.25rem;
+	}
+
+	.cert-modal-sub {
+		color: #555;
+		margin: 0 0 1.5rem;
+		font-size: 0.95rem;
+	}
+
+	.cert-section {
+		margin: 0 0 1.5rem;
+	}
+
+	.cert-section h3 {
+		display: flex;
+		align-items: baseline;
+		gap: 0.55rem;
+		font-size: 1rem;
+		font-weight: 700;
+		margin: 0 0 0.5rem;
+		letter-spacing: -0.01em;
+		padding-bottom: 0.5rem;
+		border-bottom: 2px solid #000;
+	}
+
+	.cert-section-hint {
+		font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+		font-size: 0.7rem;
+		font-weight: 600;
+		color: #555;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+	}
+
+	.cert-row {
+		display: grid;
+		grid-template-columns: 170px 1fr;
+		gap: 1rem;
+		align-items: baseline;
+		padding: 0.55rem 0;
+		border-bottom: 1px solid #eee;
+		font-size: 0.92rem;
+	}
+
+	.cert-row:last-child {
+		border-bottom: none;
+	}
+
+	.cert-name {
+		font-weight: 700;
+		color: #000;
+		font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+		font-size: 0.9rem;
+	}
+
+	.cert-desc {
+		color: #555;
+		line-height: 1.45;
+	}
+
+	@media (max-width: 480px) {
+		.cert-row {
+			grid-template-columns: 1fr;
+			gap: 0.1rem;
+			padding: 0.6rem 0;
+		}
+	}
+
+	.cert-tip {
+		background: #fef9c3;
+		border: 2px solid #000;
+		padding: 0.85rem 1rem;
+		font-size: 0.92rem;
+		line-height: 1.55;
+	}
+</style>
